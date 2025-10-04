@@ -1,0 +1,1 @@
+import{l as r,h as a,a as n}from"./main-NkSsxzLW.js";r().then(()=>{const o=document.querySelector("#searchButtonContainer");a(o);const t=document.querySelector(".heroContainer");t.querySelector(".heroText").innerHTML="<h2>Submit a Recipe</h2>";const e=document.querySelector("header");e.classList.add("headerSubmit"),console.log(e),n()});
